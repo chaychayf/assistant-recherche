@@ -1,0 +1,9 @@
+{
+  "name": "assistant-recherche",
+  "version": "1.0.0",
+  "description": "Assistant de recherche : trouver des articles, les résumer en détail, faire un schéma explicatif et un plan d'apprentissage.",
+  "author": {
+    "name": "filali chaymae"
+  },
+  "keywords": ["recherche", "articles", "revue de littérature", "résumé", "apprentissage"]
+}
