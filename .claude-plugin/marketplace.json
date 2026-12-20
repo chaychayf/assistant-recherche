@@ -1,0 +1,13 @@
+{
+  "name": "assistant-recherche",
+  "owner": {
+    "name": "filali chaymae"
+  },
+  "plugins": [
+    {
+      "name": "assistant-recherche",
+      "source": "./plugins/assistant-recherche",
+      "description": "Trouver des articles scientifiques, les analyser, les schématiser et construire un plan d'apprentissage."
+    }
+  ]
+}
